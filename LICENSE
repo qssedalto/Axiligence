@@ -1,0 +1,57 @@
+MIT-Style Non-Commercial License (MIT-NC)
+Custom license — not the standard MIT License
+
+Copyright (c) 2026 qssedalto
+
+Scope
+
+This license applies only to the original Axiligence code, documentation,
+and other materials for which qssedalto owns the necessary copyright or
+has express authority to grant the permissions below (the "Licensed
+Materials"). It does not grant rights in upstream Seldon code, third-party
+dependencies, assets, trademarks, or other materials owned by others.
+Those materials remain subject to their respective rights and licenses.
+Nothing in this license limits permissions independently granted by
+third-party licenses. In particular, the inclusion of Seldon-derived
+material in this repository does not establish permission to use,
+modify, or redistribute that material.
+
+Permission
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the Licensed Materials, to use, copy, modify, merge, publish,
+and distribute the Licensed Materials, and to permit recipients to do
+so, solely for non-commercial purposes and subject to the following
+conditions.
+
+1. Non-commercial use means use not primarily intended for or directed
+   toward commercial advantage or monetary compensation. Personal study,
+   non-commercial research, hobby projects, and non-commercial education
+   are permitted. Selling copies, offering paid access or services based
+   on the Licensed Materials, and using the Licensed Materials to obtain
+   commercial advantage are not permitted under this license.
+
+2. Commercial use requires separate prior written permission from the
+   applicable copyright holder. Requests concerning Axiligence's
+   original contributions may be directed to qssedalto via GitHub:
+   https://github.com/qssedalto
+
+3. This copyright notice, the scope statement, and this entire license
+   must be included in all copies or substantial portions of the
+   Licensed Materials. Redistribution of the Licensed Materials or
+   modifications thereof must preserve the non-commercial restriction.
+
+4. No permission is granted to use any name, logo, or trademark to imply
+   endorsement or official affiliation.
+
+THE LICENSED MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE LICENSED MATERIALS OR THE USE OR OTHER DEALINGS IN THEM.
+
+This is a custom source-available, non-commercial license. It is not the
+OSI-approved MIT License and is not represented as an open-source
+license under the Open Source Definition.
