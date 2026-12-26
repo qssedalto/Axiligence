@@ -1,0 +1,122 @@
+[
+  {
+    "id": "index",
+    "zh": "欢迎使用 Axiligence",
+    "en": "Welcome to Axiligence",
+    "icon": "house"
+  },
+  {
+    "id": "getting-started",
+    "zh": "快速入门",
+    "en": "Quick Start",
+    "icon": "play.circle"
+  },
+  {
+    "id": "conversations",
+    "zh": "与 Axiligence 对话",
+    "en": "Conversations",
+    "icon": "bubble.left.and.bubble.right"
+  },
+  {
+    "id": "models",
+    "zh": "模型与智能",
+    "en": "Models and Features",
+    "icon": "cpu"
+  },
+  {
+    "id": "rewrite",
+    "zh": "文本改写",
+    "en": "Rewrite",
+    "icon": "arrow.clockwise"
+  },
+  {
+    "id": "polish",
+    "zh": "文本润色",
+    "en": "Polish",
+    "icon": "wand.and.stars"
+  },
+  {
+    "id": "summarize",
+    "zh": "文本摘要",
+    "en": "Summarize",
+    "icon": "text.alignleft"
+  },
+  {
+    "id": "creative-writing",
+    "zh": "文学创作",
+    "en": "Creative Writing",
+    "icon": "pencil.line"
+  },
+  {
+    "id": "tone",
+    "zh": "语气转换",
+    "en": "Tone",
+    "icon": "quote.bubble"
+  },
+  {
+    "id": "attachments",
+    "zh": "图片与附件",
+    "en": "Images and Files",
+    "icon": "paperclip"
+  },
+  {
+    "id": "image-playground",
+    "zh": "图乐园",
+    "en": "Image Playground",
+    "icon": "photo"
+  },
+  {
+    "id": "tools",
+    "zh": "智能工具",
+    "en": "Tools",
+    "icon": "wrench.and.screwdriver"
+  },
+  {
+    "id": "voice",
+    "zh": "语音功能",
+    "en": "Voice",
+    "icon": "mic"
+  },
+  {
+    "id": "history",
+    "zh": "历史对话与数据管理",
+    "en": "History and Data",
+    "icon": "clock"
+  },
+  {
+    "id": "personalization",
+    "zh": "个性化设置",
+    "en": "Personalization",
+    "icon": "slider.horizontal.3"
+  },
+  {
+    "id": "privacy",
+    "zh": "隐私与安全",
+    "en": "Privacy and Security",
+    "icon": "lock"
+  },
+  {
+    "id": "shortcuts",
+    "zh": "键盘快捷键",
+    "en": "Keyboard Shortcuts",
+    "icon": "keyboard"
+  },
+  {
+    "id": "troubleshooting",
+    "zh": "常见问题与故障排除",
+    "en": "Troubleshooting",
+    "icon": "questionmark.circle"
+  },
+  {
+    "id": "cli",
+    "zh": "命令行与自动化",
+    "en": "Command Line and Automation",
+    "icon": "terminal"
+  },
+  {
+    "id": "about",
+    "zh": "关于 Axiligence",
+    "en": "About Axiligence",
+    "icon": "info.circle"
+  }
+]

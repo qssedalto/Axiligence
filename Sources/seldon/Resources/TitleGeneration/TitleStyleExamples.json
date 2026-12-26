@@ -1,0 +1,160 @@
+[
+  {
+    "category": "技术问题",
+    "title": "内存占用评估"
+  },
+  {
+    "category": "软件使用",
+    "title": "Mac拷贝路径快捷键"
+  },
+  {
+    "category": "故障排除",
+    "title": "Mac权限反复失效原因"
+  },
+  {
+    "category": "数学与统计",
+    "title": "矩阵秩判定方法"
+  },
+  {
+    "category": "编程与代码",
+    "title": "Python文本行合并实现"
+  },
+  {
+    "category": "信息查询",
+    "title": "iPad Pro 电池容量"
+  },
+  {
+    "category": "产品比较",
+    "title": "Mac与Windows对比"
+  },
+  {
+    "category": "文学创作",
+    "title": "创作长篇小说"
+  },
+  {
+    "category": "文本处理",
+    "title": "天气信息摘要"
+  },
+  {
+    "category": "日常交流",
+    "title": "中文问候"
+  },
+  {
+    "category": "项目开发",
+    "title": "UI设计与开发方案"
+  },
+  {
+    "category": "定时任务与监控",
+    "title": "午睡提醒"
+  },
+  {
+    "category": "技术问题",
+    "input": "请问为什么我的 Mac mini 内存压力变黄了？",
+    "title": "Mac 内存压力分析"
+  },
+  {
+    "category": "编程与代码",
+    "input": "请检查下面这段 Python for 循环代码，为什么运行不正确？",
+    "title": "Python 循环代码修复"
+  },
+  {
+    "category": "编程与代码",
+    "input": "grep -Fq ‘export PATH=”$HOME/.local/bin:$PATH”’ ~/.zshrc，请解释这个命令。",
+    "title": "Shell 脚本解析"
+  },
+  {
+    "category": "数学与统计",
+    "input": "已知随机变量 X 和 Y 的条件密度函数，求条件概率与边缘密度。",
+    "title": "条件概率密度求解"
+  },
+  {
+    "category": "数学与统计",
+    "input": "请详细讲解线性规划中的单纯形法。",
+    "title": "单纯形法详解"
+  },
+  {
+    "category": "数学与统计",
+    "input": "求一个三阶方阵的逆矩阵。",
+    "title": "三阶矩阵求逆"
+  },
+  {
+    "category": "文学创作",
+    "input": "请创作一首关于贝果面包的恐怖诗歌。",
+    "title": "恐怖贝果诗歌"
+  },
+  {
+    "category": "文本处理",
+    "input": "帮我润色一篇关于人工智能发展、隐私保护与独立思考的文章。",
+    "title": "人工智能与隐私"
+  },
+  {
+    "category": "故障排除",
+    "input": "为什么 Apple Intelligence 的 Private Cloud Compute 无法正常调用？",
+    "title": "云端模型授权问题"
+  },
+  {
+    "category": "项目开发",
+    "input": "请让软件支持浅色和深色应用图标。",
+    "title": "应用图标外观适配"
+  },
+  {
+    "category": "项目开发",
+    "input": "调整欢迎页面的位置，避免随机欢迎词造成输入框跳动。",
+    "title": "欢迎页布局优化"
+  },
+  {
+    "category": "项目开发",
+    "input": "请为软件添加帮助页面和使用指南。",
+    "title": "应用帮助中心开发"
+  },
+  {
+    "category": "信息查询",
+    "input": "介绍 iPad mini 8。",
+    "title": "iPad mini 8 介绍"
+  },
+  {
+    "category": "日常交流",
+    "input": "你好你好。",
+    "title": "日常问候"
+  },
+  {
+    "category": "编程与代码",
+    "input": "Explain the difference between arrays and sets in Swift.",
+    "title": "Swift Arrays vs Sets"
+  },
+  {
+    "category": "技术问题",
+    "input": "Why does my Mac use so much memory?",
+    "title": "Mac Memory Usage"
+  },
+  {
+    "category": "软件使用",
+    "input": "How can I export my notes?",
+    "title": "Exporting Notes"
+  },
+  {
+    "category": "故障排除",
+    "input": "Why is Safari slow?",
+    "title": "Safari Performance Issues"
+  },
+  {
+    "category": "文本处理",
+    "input": "帮我将会议通知的语气改得礼貌些",
+    "title": "会议通知语气调整"
+  },
+  {
+    "category": "文本处理",
+    "input": "改写校园环保倡议书",
+    "title": "校园环保倡议书改写"
+  },
+  {
+    "category": "文本处理",
+    "input": "提炼阅读报告的重点",
+    "title": "阅读报告摘要"
+  },
+  {
+    "category": "文本处理",
+    "input": "润色春游随笔",
+    "title": "春游随笔润色"
+  }
+]

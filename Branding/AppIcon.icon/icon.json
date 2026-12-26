@@ -1,0 +1,15 @@
+{
+  "fill-specializations": [
+    {"value":{"linear-gradient":["srgb:1.00000,1.00000,1.00000,1.00000","srgb:0.93900,0.95000,0.99100,1.00000"]}},
+    {"appearance":"dark","value":{"linear-gradient":["srgb:0.01800,0.03200,0.09300,1.00000","srgb:0.02800,0.00800,0.04800,1.00000"]}}
+  ],
+  "groups": [{
+    "name":"Foreground",
+    "layers":[{"name":"Ribbon","image-name":"Ribbon.png","glass":false}],
+    "position":{"scale":0.82,"translation-in-points":[0,16]},
+    "shadow":{"kind":"none","opacity":0},
+    "specular":false,
+    "translucency":{"enabled":false,"value":0}
+  }],
+  "supported-platforms":{"squares":["macOS"]}
+}
