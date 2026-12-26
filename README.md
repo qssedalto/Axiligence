@@ -47,6 +47,8 @@ seldon --prompt "Use calculator for 321 * 123" --tools tools.example.yaml
 
 ## 来源和版权
 
+Axiligence 的原创贡献采用 [MIT 风格非商业许可证（MIT-NC）](LICENSE)，允许非商业使用、修改与再分发；商业使用须另行获得权利人的书面许可。该自定义许可证并非标准 MIT 或 OSI 认可的开源许可证，仅适用于 qssedalto 有权授权的原创内容，不改变上游 Seldon 和第三方依赖的许可或权利状态。
+
 基于 [Seldon](https://github.com/singe/seldon) by Dominic White (@singe)，基准提交 a93e944。该快照未附单独的 LICENSE，保留原作者权利。未改变上游许可。欢迎词参考 [AERTEX selectWorkTexGreeting](https://github.com/qssedalto/qssed.studio/blob/12eb54cbe19e253fc15a92ee4eab61031387ae21/studio/ui-work-tex-welcome.js)。
 
 Yams、KaTeX 0.16.25、marked 15.0.12、highlight.js 11.11.1 和 DOMPurify 3.3.1 的许可证位于 Sources/seldon/Renderer/Licenses。消息正文通过本地 WebKit 渲染，脚本、样式和数学字体随应用打包。
