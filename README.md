@@ -47,7 +47,7 @@ seldon --prompt "Use calculator for 321 * 123" --tools tools.example.yaml
 
 ## 来源和版权
 
-Axiligence 的原创贡献采用 [MIT 风格非商业许可证（MIT-NC）](LICENSE)，允许非商业使用、修改与再分发；商业使用须另行获得权利人的书面许可。该自定义许可证并非标准 MIT 或 OSI 认可的开源许可证，仅适用于 qssedalto 有权授权的原创内容，不改变上游 Seldon 和第三方依赖的许可或权利状态。
+Axiligence 的原创贡献采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，许可证原文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。该许可证允许符合条款的个人及商业使用、修改、再分发及销售，但明确排除 Anthropic 及条款定义的相关主体、服务和用途。独立第三方为自身非 Anthropic 目的选择工具的权利，以许可证第 2(c) 节为准。该许可证并非标准 MIT，也不属于 OSI 认可的开源许可证。授权仅限 qssedalto 有权授权的原创贡献，不改变上游 Seldon 和第三方依赖的许可或权利状态。
 
 基于 [Seldon](https://github.com/singe/seldon) by Dominic White (@singe)，基准提交 a93e944。该快照未附单独的 LICENSE，保留原作者权利。未改变上游许可。欢迎词参考 [AERTEX selectWorkTexGreeting](https://github.com/qssedalto/qssed.studio/blob/12eb54cbe19e253fc15a92ee4eab61031387ae21/studio/ui-work-tex-welcome.js)。
 
