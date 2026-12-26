@@ -35,3 +35,59 @@ fastlane/test_output
 *.swo
 *~
 dist/
+
+# macOS local metadata
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+Icon?
+
+# Build and distribution artifacts
+/build/
+/release/
+/releases/
+*.app/
+*.dSYM/
+*.dSYM.zip
+*.pkg
+*.dmg
+*.xcarchive/
+*.xcresult/
+*.profraw
+*.profdata
+
+# Python tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor settings and logs
+.vscode/
+.idea/
+*.log
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+!.env.template
+*.p12
+*.pfx
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.key
+*.pem
+
+# Personal chat exports and local application data
+conversation-index.json
+conversations.json
+settings.json
+/chat-exports/
+/personal-data/
+/local-backups/
